@@ -1,0 +1,21 @@
+{
+  "name": "api-territoire",
+  "description": "French territorial data API — demographics, real estate, employment, education, health, risks, environment for 35,000+ communes. Powered by INSEE, DVF, France Travail, and 30+ public data sources.",
+  "version": "0.1.0",
+  "transport": {
+    "type": "streamable-http",
+    "url": "https://mcp.api-territoire.fr"
+  },
+  "authentication": {
+    "type": "api-key",
+    "header": "x-api-key",
+    "instructions": "Request a free API key at https://api-territoire.fr/keys/request"
+  },
+  "packages": {
+    "npm": "@api-territoire/mcp"
+  },
+  "links": {
+    "homepage": "https://api-territoire.fr",
+    "documentation": "https://api-territoire.fr/docs/mcp"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "name": "api-territoire-mcp",
+  "version": "0.1.1",
+  "description": "MCP server for API Territoire — French territorial data (demographics, real estate, employment, education, health, risks) for 35,000+ communes",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "france",
+    "territorial-data",
+    "real-estate",
+    "demographics",
+    "employment",
+    "api-territoire"
+  ],
+  "author": "API Territoire",
+  "license": "MIT",
+  "homepage": "https://api-territoire.fr",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mathiasextremo/api-territoire"
+  },
+  "bin": {
+    "api-territoire-mcp": "./bin/cli.js"
+  },
+  "dependencies": {
+    "mcp-remote": "^0.1.0"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
